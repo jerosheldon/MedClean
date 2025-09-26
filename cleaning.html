@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Medclean| Medical Home Cleaning</title>
+  <link rel="shortcut icon" href="img/Icon.png" type="image/x-icon">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <style>
+    body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero-section {
+
+  background: url("img/banner-clean.jpeg") center center / cover no-repeat;
+  min-height: 100vh;   /* allows flexibility */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 0 15px;     /* keeps text readable on small screens */
+}
+
+
+  .why-choose-us {
+            background-color: white;
+            color: #fff;
+            padding: 60px 20px;
+        }
+section {
+  padding-top: 60px;
+}
+
+footer {
+  background: #222;
+}
+.contact{
+  align-items: center;
+}
+
+    /* small CSS for circular images inside cards */
+    .price-img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+      margin: 0.5rem auto 1rem;
+      border: 3px solid #0d6efd; /* bootstrap primary color border */
+      box-shadow: 0 2px 6px rgba(13,110,253,0.12);
+    }
+    /* ensure card buttons stick to bottom on equal-height cards */
+    .card-body { display:flex; flex-direction:column; min-height: 260px; }
+    .card-body .btn { margin-top: auto; }
+
+     /* Animation keyframes */
+    @keyframes fadeInUp {
+        0% {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+      }
+
+       /* Apply animation to text */
+    .animated-text {
+        animation: fadeInUp 2s ease forwards;
+    }
+  </style>
+
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">MedClean</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+     <div class="collapse navbar-collapse" id="navbarNav"> 
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <!-- <li class="nav-item"><a class="nav-link" href="#medicines">Medicines</a></li> -->
+          <li class="nav-item"><a class="nav-link" href="#booking">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <!-- <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li> -->
+           <li class="nav-item"><a class="nav-link" href="medicine.html">Book Medicine</a></li>
+        </ul>
+      </div> 
+    </div>
+  </nav>
+  <!-- Hero Section -->
+<section id="home" class="hero-section text-center text-white">
+  <!-- <img src=" class="img-fluid w-100" alt="MedClean Banner"> -->
+  <div class="banner-content position-absolute top-50 start-50 translate-middle text-center">
+    <h1 class="display-4 fw-bold animated-text">Professional Medical Home Cleaning</h1>
+    <p class="animated-text">Certified, Safe, and Effective Disinfection & Cleaning Services</p>
+    <a href="#booking" class="btn btn-light btn-lg mt-3 animated-text">Book Now</a>
+  </div>
+</section>
+
+
+  <!-- Services Section -->
+  <section id="services" class="container py-5">
+    <h2 class="text-center mb-4">Our Services</h2>
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <i class="fa-solid fa-house-medical fa-3x text-primary mb-3"></i>
+        <h5>Home Disinfection</h5>
+        <p>Professional medical-grade home disinfection to remove bacteria, viruses, and fungi.</p>
+      </div>
+      <div class="col-md-4">
+        <i class="fa-solid fa-spray-can fa-3x text-primary mb-3"></i>
+        <h5>Deep Sanitization</h5>
+        <p>Thorough sanitization of living spaces, focusing on frequently touched surfaces.</p>
+      </div>
+      <div class="col-md-4">
+        <i class="fa-solid fa-truck-medical fa-3x text-primary mb-3"></i>
+        <h5>Medical Waste Disposal</h5>
+        <p>Safe and compliant disposal of medical and hazardous waste materials.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+     <h2 style="text-align: center;">why choose MedClean ?</h2>
+ <section class="why-choose-us text-center">
+
+      
+        <div class="container d-flex flex-wrap justify-content-center gap-4">
+            <div class="feature-card bg-white p-4 text-dark rounded shadow">
+                <img src="img/serve-1.jpg" alt="Support" class="mb-3" width="60"/>
+                <h5>24/7 Customer Support</h5>
+                <p>Always Here, Anytime You Need</p>  <p> helping tendency</p>
+            </div>
+            <!-- <div class="feature-card bg-white p-4 text-dark rounded shadow">
+                <img src="img/serve-4.webp" alt="Well Maintained" class="mb-3" width="60"/>
+                <h5>High quality medicine</h5>
+                <p>Your health our priority</p>
+            </div> -->
+            <div class="feature-card bg-white p-4 text-dark rounded shadow">
+                <img src="img/serve-3.jpg" alt="Flexible" class="mb-3" width="60"/>
+                <h5>Flexible Locations</h5>
+                <p>support without boundaries</p>
+            </div>
+            <div class="feature-card bg-white p-4 text-dark rounded shadow">
+                <img src="img/clean-choo.jpeg" alt="Delivery" class="mb-3" width="60"/>
+                <h5>Doorstep cleaning</h5>
+                <p>Sparkling Clean, Right at</p>  <p> Your Doorstep</p>
+            </div>
+        </div>
+    </section>
+
+ <!-- Pricing Section -->
+<section id="pricing" class="container py-5">
+  <h2 class="text-center mb-4">Pricing Packages</h2>
+
+  
+  <div class="row g-4 text-center">
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <!-- Circular image -->
+          <img src="img/dis-ing.jpg" alt="Basic Disinfection" class="price-img">
+          <h5 class="card-title">Basic Disinfection</h5>
+          <p class="card-text">Covers living room, kitchen & bathrooms.</p>
+          <h4 class="text-primary">₹599</h4>
+          <br>
+          <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#signupModal">Book Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <!-- Circular image -->
+          <img src="img/deep.jpeg" alt="Deep Sanitization" class="price-img">
+          <h5 class="card-title">Deep Sanitization</h5>
+          <p class="card-text">Includes basic + bedrooms, appliances.</p>
+          <h4 class="text-primary">₹999</h4>
+          <br>
+          <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#signupModal">Book Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <!-- Circular image -->
+          <img src="img/medi-waste.jpeg" alt="Comprehensive Package" class="price-img">
+          <h5 class="card-title">Comprehensive Package</h5>
+          <p class="card-text">Full home disinfection + medical waste disposal.</p>
+          <h4 class="text-primary">₹2499</h4>
+          <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#signupModal">Book Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Testimonials Section -->
+ <section id="testimonials" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">What Our Clients Say</h2>
+    <div class="row g-4">
+      
+      <!-- Testimonial 1 -->
+      <div class="col-md-4">
+        <div class="card p-3 shadow-sm text-center">
+          <img src="img/client-1.jpg" alt="Client 1" class="rounded-circle mx-auto mb-3" width="80" height="80">
+          <p>"Exceptional service! My home has never felt so clean and safe."</p>
+          <h6 class="mt-2">– Priya R.</h6>
+        </div>
+      </div>
+      
+      <!-- Testimonial 2 -->
+      <div class="col-md-4">
+        <div class="card p-3 shadow-sm text-center">
+          <img src="img/client_2.jpg" alt="Client 2" class="rounded-circle mx-auto mb-3" width="80" height="80">
+          <p>"Highly professional and quick. The team was very courteous."</p>
+          <h6 class="mt-2">– Rajesh K.</h6>
+        </div>
+      </div>
+      
+      <!-- Testimonial 3 -->
+      <div class="col-md-4">
+        <div class="card p-3 shadow-sm text-center">
+          <img src="img/client-3.jpg" alt="Client 3" class="rounded-circle mx-auto mb-3" width="80" height="80">
+          <p>"I recommend CleanMed for anyone concerned about home health hygiene."</p>
+          <h6 class="mt-2">– Anjali P.</h6>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+  <!-- Booking Form Section -->
+  <section id="booking" class="container py-5">
+    <h2 class="text-center mb-4">Book a Cleaning Service</h2>
+    <form id="booking-form" class="mx-auto" style="max-width:600px;">
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="Your Name" required />
+      </div>
+      <div class="mb-3">
+        <input type="email" class="form-control" placeholder="Email Address" required />
+      </div>
+      <div class="mb-3">
+        <input type="tel" class="form-control" placeholder="Phone Number" required />
+      </div>
+      <div class="mb-3">
+        <textarea class="form-control" placeholder="Service Details (Date, Address, etc.)" rows="3" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Submit Booking</button>
+    </form>
+  </section>
+
+
+    <!-- ------------------modal----------------------- -->
+    <div class="modal fade" id="signupModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content p-3">
+                <div class="modal-header">
+                    <h5 class="modal-title">Book Your service</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form class="mx-auto" style="max-width: 500px;">
+                        <input type="text" class="form-control mb-3" placeholder="Full Name" required/>
+                        <input type="number" class="form-control mb-3" placeholder="Phone Number" required/>
+                        <input type="text" class="form-control mb-3" placeholder="Address" required/>
+                        <label class="mb-1">From</label>
+                        <input type="date" class="form-control mb-3" required/>
+                        <label class="mb-1">To</label>
+                        <input type="date" class="form-control mb-3" required/>
+                        <button type="submit" class="btn btn-success w-100">Book Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- Footer Section -->
+<footer class="bg-dark text-white pt-5 pb-4">
+  <hr class="bg-white">
+  <div class="container text-md-start">
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-md-4 col-lg-4 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 text-success fw-bold">MedClean</h5>
+        <p>Professional Medical Home Cleaning & Disinfection Services. Certified, safe, and reliable for a healthier living space.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 text-success fw-bold">Quick Links</h5>
+        <p><a href="index.html" class="text-white text-decoration-none">Home</a></p>
+        <p><a href="#shop"      class="text-white text-decoration-none">Shop</a></p>
+        <p><a href="login.html" class="text-white text-decoration-none" data-bs-toggle="modal" data-bs-target="#loginModal">Login</a></p>
+        <p><a href="login.html" class="text-white text-decoration-none" data-bs-toggle="modal" data-bs-target="#registerModal">Register</a></p>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 text-success fw-bold">Contact</h5>
+        <p><i class="fas fa-home me-3"></i> Chennai, India</p>
+        <p><i class="fas fa-envelope me-3"></i> support@medclean.com</p>
+        <p><i class="fas fa-phone me-3"></i> +91 98765 43210</p>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 text-success fw-bold">Follow Us</h5>
+        <a href="#" class="fs-4 me-3 text-white"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="fs-4 me-3 text-white"><i class="fab fa-twitter"></i></a>
+
+                                         
+        <a href="#" class="fs-4 me-3 text-white"><i class="fab fa-instagram"></i></a>
+      </div>
+
+    </div>
+
+    <hr class="my-3 bg-white">
+
+    <div class="row d-flex justify-content-center">
+      <div class="col-md-7 col-lg-8">
+        <p class="text-center">© 2025 MedClean. All rights reserved.</p>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</footer>
